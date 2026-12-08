@@ -41,7 +41,7 @@ The **SQL Visualization & Business Intelligence** market is estimated at **$30â€
 
 ## ðŸ“¦ Open-Source GitHub Projects
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Apache Superset Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | **[Apache Superset](https://github.com/apache/superset)** | Enterprise-ready data exploration & visualization platform featuring SQL Lab, 40+ chart types, caching, fine-grained RBAC, and embedded SDKs. |
 | [![Metabase Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | **[Metabase](https://github.com/metabase/metabase)** | Popular BI tool allowing both non-technical users and SQL analysts to create interactive dashboards, automated Slack/email pulses, and SQL questions. |
@@ -69,7 +69,7 @@ The **SQL Visualization & Business Intelligence** market is estimated at **$30â€
 | [![Shaper Stars](https://img.shields.io/github/stars/shaperhq/shaper?style=social&color=white)](https://github.com/shaperhq/shaper/stargazers) | **[Shaper](https://github.com/shaperhq/shaper)** | Minimalist, DuckDB-powered BI dashboarding tool built around pure SQL queries. |
 | [![dbt Core Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers) | **[dbt Core](https://github.com/dbt-labs/dbt-core)** | Model clean, tested, documented SQL tables & metrics that power downstream BI dashboards reliably. |
 
-> **Sorting:** By GitHub stars (descending, as of Dec 2026). Star badges link to each repo's stargazers page.
+> **Sorting:** By GitHub_Stars (descending, as of Dec 2026). Stars_Badges link to each repo's stargazers page.
 
 ### ðŸŽ¯ Recommended Open-Source Stack Combinations
 
